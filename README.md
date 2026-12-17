@@ -20,8 +20,6 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SasankaRW&bg_color=10261a&color=b6f2c3&title_color=e2e2e9&line=7fd99a&point=ffffff&area=true&area_color=1f4d2e&hide_border=true&radius=32&custom_title=Contributions%20in%20the%20last%20year" alt="Contribution graph" width="100%" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SasankaRW&background=1B1B1F&border=1B1B1F&stroke=34405A&ring=A8C8FF&fire=FFB68F&currStreakNum=E2E2E9&sideNums=E2E2E9&currStreakLabel=A8C8FF&sideLabels=C4C6D0&dates=8E909C&border_radius=32&hide_border=true" alt="GitHub streak" width="100%" />
 
 <!--START_SECTION:waka-->
